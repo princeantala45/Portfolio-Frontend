@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prince Antala - Portfolio</title>
+    <link rel="icon" type="image/png" href="PA.png">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="no-scroll">
+    <!-- Preloader -->
+    <div id="preloader">
+        <img src="Programing.gif" alt="Loading...">
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="index.html">
+                <div class="logo">
+                    <img src="PA.png" alt="PA" class="nav-logo-img">
+                    Prince Antala
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+                    <li>
+        <a href="https://princeantala-backend.onrender.com/" target="_blank">Admin</a>
+    </li>
+            </ul>
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="about" class="hero section reveal">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="greeting">Hello, I'm</span>
+                    <h1 class="name">Prince Antala</h1>
+                    <h2 class="role">Backend Developer (Python/Django)</h2>
+                    <p class="summary">
+                        Web Developer with strong skills in Python and Django, focused on building secure, scalable, and
+                        user-friendly web applications. Experienced in developing full-stack projects with features like
+                        authentication systems, admin dashboards, and structured database design. Comfortable working on
+                        real-world applications, handling both backend logic and frontend integration.
+                    </p>
+                    <div class="contact-info">
+                        <span><i class="fas fa-phone"></i> 7990972794</span>
+                        <span><i class="fas fa-envelope"></i> princeantala45@gmail.com</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Ahmedabad, Gujarat</span>
+                    </div>
+
+                    <div class="action-buttons">
+                        <!-- Replace href with actual resume link when available -->
+                        <a href="Prince-Antala-Backend-Developer.pdf" class="btn btn-primary" download><i class="fas fa-download"></i> Download Resume</a>
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/prince-antala-158268367/" target="_blank"
+                                class="social-icon linkedin"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://github.com/princeantala45/" target="_blank" class="social-icon github"><i
+                                    class="fab fa-github"></i></a>
+                            <a href="https://www.instagram.com/princeantala45?igsh=MWVzMG1kZHFucXY0Ng==" target="_blank"
+                                class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.facebook.com/share/1H5Qnu2Lcy/" target="_blank"
+                                class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://x.com/princeantala45" target="_blank" class="social-icon twitter"><i
+                                    class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <img src="passport_photo.jpeg" alt="Prince Antala">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section reveal">
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">12/2025 – Present</div>
+                    <div class="timeline-content">
+                        <h3>Backend Developer Internship</h3>
+                        <h4>Yellow Panther <a href="#" class="link-icon"><i class="fas fa-link"></i></a></h4>
+                        <p class="location">Ahmedabad</p>
+                        <p class="desc">Developed and maintained scalable backend systems using Django and Django REST
+                            Framework.</p>
+                        <ul class="task-list">
+                            <li>Designed and implemented generic RESTful APIs and API views for faster and scalable
+                                backend development.</li>
+                            <li>Built structured API endpoints to support dynamic frontend applications.</li>
+                            <li>Implemented secure user authentication and role-based access control for protected
+                                resources.</li>
+                            <li>Optimized API performance by improving query efficiency and reducing response time.</li>
+                            <li>Designed and managed database schemas, ensuring data consistency and scalability.</li>
+                            <li>Applied best practices for validation, error handling, and overall API reliability.</li>
+                            <li>Collaborated with frontend developers to ensure smooth integration and seamless data
+                                flow.</li>
+                            <li>Focused on writing clean, maintainable, and well-structured code.</li>
+                            <li>Assisted in debugging, testing, and enhancing backend performance for production-ready
+                                features.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section reveal">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category card">
+                    <div class="skill-icon"><i class="fas fa-server"></i></div>
+                    <h3>Backend Tech Stack</h3>
+                    <p>Python, Django, Django REST Framework, Core PHP</p>
+                </div>
+                <div class="skill-category card">
+                    <div class="skill-icon"><i class="fas fa-desktop"></i></div>
+                    <h3>Frontend Tech Stack</h3>
+                    <p>HTML, CSS, Tailwind CSS, JavaScript</p>
+                </div>
+                <div class="skill-category card">
+                    <div class="skill-icon"><i class="fas fa-database"></i></div>
+                    <h3>Database</h3>
+                    <p>PostgreSQL, MySQL, SQLite</p>
+                </div>
+                <div class="skill-category card">
+                    <div class="skill-icon"><i class="fas fa-cloud"></i></div>
+                    <h3>Deployment</h3>
+                    <p>Netlify, Render, InfinityFree</p>
+                </div>
+                <div class="skill-category card">
+                    <div class="skill-icon"><i class="fas fa-tools"></i></div>
+                    <h3>Developer Tools</h3>
+                    <p>Git, GitHub, Chrome DevTools, VS Code, Pycharm, Postman</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section reveal">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card card reveal-left">
+                    <div class="project-header">
+                        <h3>Ikhedut-Portal</h3>
+                        <span class="project-date">01/2026 – 03/2026</span>
+                    </div>
+                    <ul class="task-list">
+                        <li>Built a full-stack agriculture platform using Django enabling users to buy/sell crops, post
+                            advertisements, and access agricultural information.</li>
+                        <li>Integrated Daily APMC market price updates to support real-time decision-making for farmers
+                            and traders.</li>
+                        <li>Implemented secure authentication and role-based access, along with an admin approval system
+                            for crop listings and ads.</li>
+                        <li>Developed a dynamic Admin Dashboard (CMS) to manage users, content, advertisements, and
+                            platform data efficiently without code changes.</li>
+                    </ul>
+                    <div class="project-links mt-auto">
+                        <a href="https://ikhedut-gujarat-gov-in.onrender.com/" target="_blank"
+                            class="btn btn-outline"><i class="fas fa-external-link-alt"></i> Live Preview</a>
+                    </div>
+                </div>
+
+                <div class="project-card card reveal-right">
+                    <div class="project-header">
+                        <h3>Turf Booking System</h3>
+                        <span class="project-date">01/2025 – 04/2025</span>
+                    </div>
+                    <ul class="task-list">
+                        <li>Developed a turf booking platform using Core PHP allowing users to book sports turfs and
+                            purchase related products.</li>
+                        <li>Implemented user authentication and real-time booking management for a smooth reservation
+                            experience.</li>
+                        <li>Built an Admin Panel to manage bookings, users, and products efficiently.</li>
+                        <li>Designed optimized database relationships and backend logic to ensure reliable performance.
+                        </li>
+                        <li>Recognized as the Best Project in college for functionality and implementation.</li>
+                    </ul>
+                    <div class="project-links mt-auto">
+                        <a href="https://turfbookingsystem.ct.ws/" target="_blank" class="btn btn-outline"><i
+                                class="fas fa-external-link-alt"></i> Live Preview</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Others Section -->
+        <section id="education" class="education section reveal">
+            <h2 class="section-title">Education & Achievements</h2>
+            <div class="two-column">
+                <div class="column reveal-left">
+                    <div class="card edu-card fancy-card">
+                        <div class="card-icon-bg"><i class="fas fa-graduation-cap"></i></div>
+                        <h3>Education</h3>
+                        <div class="edu-item">
+                            <h4>Bachelor of Computer Application (BCA)</h4>
+                            <p class="edu-school">Kadi Sarva Vishwavidyalaya</p>
+                            <p class="edu-date"><i class="far fa-calendar-alt"></i> 06/2023 – 04/2026</p>
+                        </div>
+                    </div>
+
+                    <div class="card extra-card">
+                        <h3><i class="fas fa-dumbbell text-secondary"></i> Strengths</h3>
+                        <div class="tags">
+                            <span class="tag">Teamwork</span>
+                            <span class="tag">Time Management</span>
+                            <span class="tag">Communication Skills</span>
+                            <span class="tag">Strong attention to detail</span>
+                            <span class="tag">Fast learner and self-starter</span>
+                            <span class="tag">Strong sense of responsibility</span>
+                        </div>
+                    </div>
+
+                    <div class="card extra-card">
+                        <h3><i class="fas fa-language text-secondary"></i> Languages</h3>
+                        <div class="tags">
+                            <span class="tag">Hindi</span>
+                            <span class="tag">English</span>
+                            <span class="tag">Gujarati</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="column reveal-right">
+                    <div class="card achievements-card">
+                        <h3><i class="fas fa-trophy text-secondary"></i> Certificates & Achievements</h3>
+
+                        <a href="https://drive.google.com/file/d/1kmQ0HPYmiCG1PlzzvKgb665l0KMvwSVI/view" target="_blank"
+                            class="achievement-card-link">
+                            <div class="achievement-item-modern">
+                                <div class="achievement-icon"><i class="fas fa-award"></i></div>
+                                <div class="achievement-content">
+                                    <h4>Best Project of the Year Award (2025–26)</h4>
+                                    <p>Awarded by N. P. College of Computer Studies & Management for Turf Booking
+                                        System.</p>
+                                </div>
+                                <div class="achievement-arrow"><i class="fas fa-chevron-right"></i></div>
+                            </div>
+                        </a>
+
+                        <a href="https://drive.google.com/file/d/1ROznfebZkDSBdCchmu1_Bj_Qvq2fKwTh/view" target="_blank"
+                            class="achievement-card-link">
+                            <div class="achievement-item-modern">
+                                <div class="achievement-icon"><i class="fas fa-certificate"></i></div>
+                                <div class="achievement-content">
+                                    <h4>Certificate of Merit-1</h4>
+                                    <p>Recognized for outstanding academic achievement (2024–2025).</p>
+                                </div>
+                                <div class="achievement-arrow"><i class="fas fa-chevron-right"></i></div>
+                            </div>
+                        </a>
+
+                        <a href="https://drive.google.com/file/d/1zxMr1StyAdCKPclZevyVpd2oxTLeIYeF/view" target="_blank"
+                            class="achievement-card-link">
+                            <div class="achievement-item-modern">
+                                <div class="achievement-icon"><i class="fas fa-certificate"></i></div>
+                                <div class="achievement-content">
+                                    <h4>Certificate of Merit-2</h4>
+                                    <p>Recognized for outstanding academic achievement (2023–2024).</p>
+                                </div>
+                                <div class="achievement-arrow"><i class="fas fa-chevron-right"></i></div>
+                            </div>
+                        </a>
+
+                        <a href="https://drive.google.com/file/d/1ByMMk4gH4OCiCtGQxKfZDbT4R6BJ7BaC/view" target="_blank"
+                            class="achievement-card-link">
+                            <div class="achievement-item-modern">
+                                <div class="achievement-icon"><i class="fab fa-python"></i></div>
+                                <div class="achievement-content">
+                                    <h4>Python Programming Excellence</h4>
+                                    <p>Scored 100/100 marks in University exam.</p>
+                                </div>
+                                <div class="achievement-arrow"><i class="fas fa-chevron-right"></i></div>
+                            </div>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section reveal">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info-cards reveal-left">
+                    <div class="card contact-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <h3>Email Me</h3>
+                        <p>princeantala45@gmail.com</p>
+                        <a href="mailto:princeantala45@gmail.com" class="contact-link">Send a message <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="card contact-card">
+                        <div class="contact-icon"><i class="fas fa-phone-alt fa-flip-horizontal"></i></div>
+                        <h3>Call Me</h3>
+                        <p>+91 7990972794</p>
+                        <a href="tel:+917990972794" class="contact-link">Call now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="card contact-card">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <h3>Location</h3>
+                        <p>Ahmedabad, Gujarat</p>
+                        <a href="#" class="contact-link">View on map <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper card reveal-right">
+                    <form class="contact-form" id="contactForm" method="post">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="What's your name?" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" placeholder="Where can I reach you?" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="What's on your mind?" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5"
+                                placeholder="Tell me about your project, ideas, or just say hello! I'd love to hear from you."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">Send Message <i
+                                class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer class="footer-centered">
+        <div class="footer-container">
+            <h2 class="footer-logo">Prince Antala</h2>
+            <p class="footer-tagline">Thanks for visiting my portfolio!</p>
+
+            <div class="footer-socials-centered">
+                <a href="https://www.linkedin.com/in/prince-antala-158268367/" class="social-icon-btn linkedin"><i
+                        class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/princeantala45/" class="social-icon-btn github"><i
+                        class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/princeantala45?igsh=MWVzMG1kZHFucXY0Ng=="
+                    class="social-icon-btn instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/share/1H5Qnu2Lcy/" class="social-icon-btn facebook"><i
+                        class="fab fa-facebook-f"></i></a>
+                <a href="https://x.com/princeantala45" class="social-icon-btn twitter"><i
+                        class="fab fa-twitter"></i></a>
+            </div>
+
+            <div class="footer-stats">
+                <img src="https://api.visitorbadge.io/api/visitors?path=princeantala45.github.io&label=Visitors&countColor=%2337d67a"
+                    alt="visitor counter" />
+            </div>
+
+            <div class="footer-copyright">
+                <p>&copy; 2026 Prince Antala. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Scroll to Top Progress Button -->
+    <div class="progress-wrap">
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+        <i class="fas fa-arrow-up"></i>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script.js"></script>
+</body>
+
+</html> 
